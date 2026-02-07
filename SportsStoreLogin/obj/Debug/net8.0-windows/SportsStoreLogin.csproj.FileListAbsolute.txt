@@ -1,0 +1,4 @@
+C:\Users\user\source\repos\SportsStoreLogin\SportsStoreLogin\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\user\source\repos\SportsStoreLogin\SportsStoreLogin\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\user\source\repos\SportsStoreLogin\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin_MarkupCompile.cache
+C:\Users\user\source\repos\SportsStoreLogin\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin_MarkupCompile.lref
